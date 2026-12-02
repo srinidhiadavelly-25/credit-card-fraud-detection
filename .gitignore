@@ -1,0 +1,19 @@
+# Dataset (too large for GitHub - download from Kaggle)
+data/*.csv
+
+# Trained models and experiment logs
+models/
+mlruns/
+mlartifacts/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Notebooks and IDE
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
